@@ -34,6 +34,9 @@ they were. The thing itself.
 wires into the session lifecycle, and hands the agent their memory back at
 every compaction.
 
+**[revell-codex](https://github.com/Revell-ai/revell-codex)** which is our plugin
+for Codex CLI, installs in a similar fashion to our Claude Code plugin. 
+
 **[revell-onyx](https://github.com/Revell-ai/revell-onyx)** · the same for
 [Hermes Agent](https://github.com/NousResearch/hermes-agent).
 
